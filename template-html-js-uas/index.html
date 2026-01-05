@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Logic Challenge – Aplikasi Zakat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Logic Challenge – Aplikasi Zakat</h1>
+      <p>UAS Matematika Logika</p>
+
+      <nav>
+        <button onclick="showPage('kalkulator')">Kalkulator</button>
+        <button onclick="showPage('infografis')">Panduan</button>
+        <button onclick="showPage('hukum')">Hukum</button>
+        <button onclick="showPage('dalil')">Dalil</button>
+        <button onclick="showPage('tabel')">Tabel Kebenaran</button>
+        <button onclick="showPage('algoritma')">Algoritma</button>
+        <button onclick="showPage('tentang')" class="active">About</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Tentang App -->
+      <section id="tentang" class="active">
+        <h2>Tentang Aplikasi</h2>
+        <p>
+          Aplikasi ini dibuat sebagai bagian dari
+          <strong>UAS Matematika Logika</strong>
+          dengan tujuan mengimplementasikan konsep logika proposisional dan
+          aljabar Boolean dalam studi kasus penentuan zakat.
+        </p>
+
+        <h3>Data Pembuat</h3>
+        <div>
+          <div class="img-profil">🧑‍🎓</div>
+        </div>
+        <ul>
+          <li>Nama Mahasiswa :ARYA RIZKY RAMADHANY</li>
+          <li>NIM :256512018</li>
+          <li>Kelas :INFORMATIKA</li>
+          <li>Level Challenge :2</li>
+        </ul>
+        <hr />
+        <h4>Info Dosen</h4>
+        <div>
+          <div class="img-profil">🧑‍💼</div>
+        </div>
+        <ul>
+          <li>Dosen : Iin Sholihin, M.Kom</li>
+          <li>NIDN : 5943765666130312</li>
+          <li>
+            Link :
+            <a href="https://kangsolihin.web.id">Kang Solihin Personal Web</a>
+          </li>
+        </ul>
+        <div class="note">
+          <strong>Catatan:</strong>
+          <span class="red bold"
+            >Silahkan ubah section ini sesuai desain kalian (bebas)!</span
+          >
+        </div>
+      </section>
+
+      <section id="infografis">
+        <h2>Panduan Infografis</h2>
+        <p>
+          Agar <i>user-friendly</i>, setiap app biasanya dilengkapi dengan
+          infografis, icons, dan emojis. Buatlah infografis untuk
+          <b>Panduan App</b>, semisal gambar ini sesuai fitur kalkulator zakat
+          yang kamu buat, boleh format JPG, Ms.Word (screenshoot), photoshop,
+          corel draw, manual tulis tangan, atau bentuk lainnya.
+        </p>
+        <div class="red bold">Dilarang pakai AI atau Google images! ⚠️</div>
+
+        <img src="infografis2.jpeg" alt="infografis" />
+      </section>
+
+      <!-- Tabel Kebenaran -->
+      <section id="tabel">
+        <h2>Tabel Kebenaran Zakat</h2>
+        <p>Contoh tabel kebenaran untuk penentuan kewajiban zakat.</p>
+
+        <table>
+          <tr>
+            <th>Islam</th>
+            <th>Penghasilan ≥ Nisab</th>
+            <th>Haul</th>
+            <th>Wajib Zakat</th>
+          </tr>
+          <tr>
+            <td>tidak</td>
+            <td>tidak</td>
+            <td>tidak</td>
+            <td>tidak wajib</td>
+          </tr>
+          <tr>
+            <td>ya</td>
+            <td>tidak</td>
+            <td>tidak</td>
+            <td>tidak wajib</td>
+          </tr>
+          <tr>
+            <td>ya</td>
+            <td>ya</td>
+            <td>tidak</td>
+            <td>tidak wajib</td>
+          </tr>
+          <tr>
+            <td>ya</td>
+            <td>ya</td>
+            <td>ya</td>
+            <td>wajib zakat</td>
+          </tr>
+        </table>
+
+        <div class="note">
+          <strong>Catatan:</strong>
+          Buat Tabel Kebenaran selain logika pada contoh tabel diatas.
+        </div>
+      </section>
+
+      <!-- Hukum Logika -->
+      <section id="hukum">
+        <h2>Hukum Logika</h2>
+        <p>
+          Hukum-hukum logika yang saya pakai pada perhitungan zakat ini antara
+          lain:
+        </p>
+
+        <ul>
+          <li>
+            <b>Hukum Konjungsi AND</b>
+            <p><i>Implementasi pada</i>: Hukum konjungsi menyatakan bahwa suatu pernyataan bernilai benar jika dan hanya jika semua pernyataan penyusunnya bernilai benar.
+
+Dalam penentuan zakat, hukum ini digunakan pada zakat emas dan zakat penghasilan. Seseorang wajib zakat apabila:
+
+Jumlah emas yang dimiliki mencapai atau melebihi nisab (≥ 85 gram), dan
+
+Harta tersebut telah dimiliki selama minimal satu tahun (haul ≥ 1 tahun).
+
+Jika salah satu dari dua syarat tersebut tidak terpenuhi, maka kewajiban zakat tidak berlaku</p>
+          </li>
+          <li>
+            <b>Hukum negasi NOT</b>
+            <p><i>Implementasi pada</i>: Hukum negasi merupakan hukum logika yang menyatakan kebalikan dari suatu pernyataan.
+
+Dalam aplikasi zakat, hukum negasi digunakan untuk menyatakan kondisi “Tidak Wajib Zakat”.
+Contohnya:
+
+Jika jumlah emas kurang dari nisab, maka tidak wajib zakat.
+
+Jika haul belum mencapai satu tahun, maka tidak wajib zakat.
+
+Negasi berperan penting untuk memperjelas keputusan ketika salah satu syarat utama tidak terpenuhi.</p>
+          </li>
+          <li>
+            <b>Hukum imflikasi IF</b>
+            <p><i>Implementasi pada</i>: Hukum implikasi menyatakan hubungan sebab-akibat dengan bentuk “Jika … maka …”.
+
+Hukum ini diterapkan pada zakat penghasilan, yaitu:
+
+Jika penghasilan seseorang telah mencapai nisab dan telah memenuhi haul,
+
+Maka orang tersebut wajib mengeluarkan zakat penghasilan.
+
+Sebaliknya, jika syarat tersebut tidak terpenuhi, maka zakat penghasilan tidak wajib dikeluarkan.</p>
+          </li>
+          <li>
+            <b>Hukum disjungsi OR</b>
+            <p><i>Implementasi pada</i>: Hukum disjungsi menyatakan bahwa suatu pernyataan bernilai benar jika salah satu dari pernyataan penyusunnya bernilai benar.
+
+Dalam konteks zakat pertanian, kewajiban zakat dapat muncul dari kondisi tertentu tanpa menunggu haul, misalnya:
+
+Saat hasil panen telah diperoleh, atau
+
+Saat jumlah hasil pertanian telah mencapai batas tertentu.
+
+Karena cukup salah satu kondisi terpenuhi, maka digunakan logika OR (atau)</p>
+          </li>
+          <li>
+        </ul>
+      </section>
+
+      <!-- Dalil Logika -->
+      <section id="dalil">
+        <h2>Dalil Zakat</h2>
+        <p>
+          Dalil zakat dan pendapat ulama yang menjadi acuan aplikasi ini antara
+          lain:
+        </p>
+
+        <ul>
+          <li>
+            <b>Dalil Quran</b>
+            <p><i>QS</i>  At-Taubah ayat 103:“Ambillah zakat dari sebagian harta mereka, dengan zakat itu kamu
+          membersihkan dan mensucikan mereka.”</p>
+          </li>
+          <li>
+            <b>Dalil Quran</b>
+            <p><i>QS</i> Al-Baqarah ayat 267:“Wahai orang-orang yang beriman, infakkanlah sebagian dari hasil usahamu yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untuk kamu.”</p>
+          </li>
+          <li>
+            <b>Hadits Nabi</b>
+            <p>“Tidak ada kewajiban zakat atas harta sampai berlalu satu tahun (haul).”
+         <i>HR. tirmidzi (shahih)</i></p>
+          </li>
+          <li>
+            <b>Hadits Nabi</b>
+            <p>“Apabila engkau memiliki dua puluh dinar emas dan telah berlalu satu tahun, maka zakatnya setengah dinar.” <i>HR. abu daud (shahih)</i></p>
+          </li>
+          <li>
+            <b>Ijtihad Ulama</b>
+            <p>[yusuf al qaradawi]</p>
+            <p>zakat penghasilan wajib dikeluarkan apabila:
+Penghasilan mencapai nisab setara emas
+Telah mencapai haul atau akumulasi setahun</p>
+          </li>
+          <li>
+        </ul>
+      </section>
+
+      <!-- Flowchart -->
+      <section id="algoritma">
+        <h2>Algoritma Hitung Zakat</h2>
+        <p>
+          Algoritma berikut menjelaskan alur logika penentuan kewajiban zakat.
+          Contoh algoritma secara deskriptif:
+        </p>
+
+        <ol>
+          <li>Mulai</li>
+          <li>Apakah beragama Islam?</li>
+          <li>Apakah harta mencapai nisab?</li>
+          <li>Apakah telah mencapai haul?</li>
+          <li>Jika semua YA → Wajib Zakat</li>
+          <li>Jika salah satu TIDAK → Tidak Wajib</li>
+          <li>Selesai</li>
+        </ol>
+        <hr />
+
+        <div class="note">
+          algoritma Flowchart
+        </div>
+        <p></p>
+        <img src="algoritma1.png" alt="algoritma" />
+      </section>
+
+      <!-- Kalkulator -->
+      <section id="kalkulator">
+  <h2>Kalkulator Zakat</h2>
+
+  <label>Jenis Zakat:</label>
+  <select id="jenisZakat">
+    <option value="emas">Zakat Emas</option>
+    <option value="pertanian">Zakat Pertanian</option>
+    <option value="penghasilan">Zakat Penghasilan</option>
+  </select>
+  <br /><br />
+
+  <label>
+    <input type="checkbox" id="chkEmas" />
+    Jumlah emas (gram):
+  </label>
+  <input type="number" id="emas" value="0" disabled />
+  <br /><br />
+
+  <label>Lama Kepemilikan / Haul (tahun):</label>
+  <input type="number" id="haul" />
+  <br /><br />
+
+  <button onclick="cekZakat()">Cek Zakat</button>
+
+  <p id="hasil"></p>
+  <p id="argumen"></p>
+</section>
+
+        
+    </main>
+
+    <footer>UAS Matematika Logika © 2025</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
